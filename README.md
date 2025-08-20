@@ -1,2 +1,2 @@
 # mokas-magic-8
-all of my non-confidential projects 
+magic 8 ball code
